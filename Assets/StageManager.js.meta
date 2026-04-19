@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/c0711caf-cb4b-4ebb-8d62-ede115cbd676>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> a4305a1c-7fa5-4a80-a448-bb6173b23c6d
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> a4305a1c-7fa5-4a80-a448-bb6173b23c6d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 1a93b912-6c8d-458b-9478-f9a5a798bec2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/1a93b912-6c8d-458b-9478-f9a5a798bec2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: a20a21aa-c82c-441b-8efe-fa185be211d1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    blade: false
+    eyeCrossSection: false
+    eyeNormal: false
+    lens: false
+    lensAfter: false
+    lensIncision: false
+    modelRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - eyeNormal: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      blade: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      eyeCrossSection: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lens: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lensIncision: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lensAfter: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      modelRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lens-studio": {
+      "type": "http",
+      "url": "http://localhost:50049/mcp",
+      "headers": {
+        "Authorization": "Bearer 0AbmkYJhMmEs5PrZOblz36t9o71fGbduZD2RE0ipE-bycxrAtqzro_bJ_ARX47RK"
+      }
+    }
+  }
+}

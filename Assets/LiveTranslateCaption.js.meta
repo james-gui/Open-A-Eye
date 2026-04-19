@@ -1,0 +1,74 @@
+- !<AssetImportMetadata/5efb4c91-ecf0-4ee1-8dd0-a8a63211b3a2>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 1c3c4855-9b1f-4ff8-b4c1-3f1b6b7a2f51
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 1c3c4855-9b1f-4ff8-b4c1-3f1b6b7a2f51
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 8f4f099c-9981-4e6e-a4fe-634c0eb9f38a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/8f4f099c-9981-4e6e-a4fe-634c0eb9f38a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 2d4f2cfd-5f44-4cc5-b6d6-50f3799f4933
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    asrOnlyMode: false
+    authHeaderName: false
+    authHeaderValue: false
+    autoSwapSpanishEnglish: false
+    captionText: false
+    captionYOffset: false
+    debugLogging: false
+    interimDebounceSeconds: false
+    internetModule: false
+    silenceUntilTerminationMs: false
+    sourceLanguage: false
+    startOnAwake: false
+    statusText: false
+    statusYOffset: false
+    targetLanguage: false
+    translateInterimResults: false
+    translationUrl: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - internetModule: !<reference.InternetModule> 00000000-0000-0000-0000-000000000000
+      captionText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      statusText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      translationUrl: "https://your-server.example.com/translate"
+      sourceLanguage: es
+      targetLanguage: en
+      autoSwapSpanishEnglish: true
+      startOnAwake: true
+      asrOnlyMode: true
+      translateInterimResults: true
+      interimDebounceSeconds: 0.450000
+      captionYOffset: -0.080000
+      statusYOffset: 0.080000
+      silenceUntilTerminationMs: 1200
+      authHeaderName: ""
+      authHeaderValue: ""
+      debugLogging: true
+  ScriptTypes:
+    -
+      {}

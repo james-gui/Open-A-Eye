@@ -1,0 +1,8 @@
+{
+  "name": "realityshift-translation-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "translate-server": "node backend/translate-server.mjs"
+  }
+}
